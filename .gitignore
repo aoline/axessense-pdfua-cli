@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+*.log
+*.tmp
+*.json
+*.pdf
+axes-output.json
+report.json
+debug_valid.json
