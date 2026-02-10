@@ -3,7 +3,6 @@ node_modules/
 .env.*
 *.log
 *.tmp
-*.json
 *.pdf
 axes-output.json
 report.json

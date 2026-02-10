@@ -13,7 +13,6 @@ program
   .description('CLI for axesSense Cloud accessibility checks')
   .requiredOption('-f, --file <path>', 'PDF file to check')
   .option('-k, --api-key <key>', 'axesSense API Key (or set AXES_API_KEY env var)')
-  .option('--base-url <url>', 'axesSense API base URL (or set AXES_API_URL env var)')
   .option('-n, --name <string>', 'Job name', 'ci-job')
   .option('-c, --checksets <items>', 'Comma-separated checksets (pdfua, wcag2)', 'pdfua')
   .option('--max-errors <n>', 'Fail if errors > n', parseInt)
@@ -32,7 +31,7 @@ if (!apiKey) {
   process.exit(1);
 }
 
-const AXES_API_URL = options.baseUrl || process.env.AXES_API_URL || 'https://api.axes4.com/sense/v2';
+const AXES_API_URL = 'https://api.axes4.com/sense/v2';
 const POLLING_INTERVAL_MS = 2000;
 const MAX_POLLING_ATTEMPTS = 60; // 2 minutes timeout
 
